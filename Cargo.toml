@@ -1,0 +1,18 @@
+[package]
+name = "ara983"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 983 Previsão de Desastres — alertas simulados e rotulados a partir de sinais fictícios, locais e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara983"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara983"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
